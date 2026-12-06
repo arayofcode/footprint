@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedAt": "2026-11-29T05:23:43.911939238Z",
+  "generatedAt": "2026-12-06T05:37:01.461288292Z",
   "username": "arayofcode",
   "stats": {
     "PRsOpened": 10,
@@ -448,7 +448,7 @@
     {
       "repo": "SigNoz/foundry",
       "repoURL": "https://github.com/SigNoz/foundry",
-      "impactScore": 10.214859964089726,
+      "impactScore": 10.239606691020418,
       "prCount": 0
     },
     {
