@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedAt": "2026-12-13T11:28:42.880208245Z",
+  "generatedAt": "2026-12-20T03:29:44.866729601Z",
   "username": "arayofcode",
   "stats": {
     "PRsOpened": 10,
@@ -448,7 +448,7 @@
     {
       "repo": "SigNoz/foundry",
       "repoURL": "https://github.com/SigNoz/foundry",
-      "impactScore": 10.239606691020418,
+      "impactScore": 10.275951234388167,
       "prCount": 0
     },
     {
@@ -478,7 +478,7 @@
     {
       "repo": "postgres/pgcommitfest",
       "repoURL": "https://github.com/postgres/pgcommitfest",
-      "impactScore": 5.927575654691111,
+      "impactScore": 5.946255707199397,
       "prCount": 0
     }
   ],

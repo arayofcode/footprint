@@ -1,6 +1,6 @@
 # OSS Footprint: @arayofcode
 
-*Generated on December 13, 2026*
+*Generated on December 20, 2026*
 
 ## Impact Snapshot
 
@@ -97,7 +97,7 @@
 
 ### [SigNoz/foundry](https://github.com/SigNoz/foundry/pulls?q=is%3Apr+author%3Aarayofcode)
 
-*Total Impact: **10.2** · 0 PR(s)*
+*Total Impact: **10.3** · 0 PR(s)*
 
 - 💬 **[[foundryctl] Enable version upgrades via the `upgrade` command](https://github.com/SigNoz/foundry/issues/166#issuecomment-6274959782)** (Oct 19, 2026)
 - 💬 **[[foundryctl] Enable version upgrades via the `upgrade` command](https://github.com/SigNoz/foundry/issues/166#issuecomment-6247391573)** (Oct 18, 2026)
